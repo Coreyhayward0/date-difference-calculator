@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Date Difference Calculator</title>
+<style>
+body{font-family:Arial;background:#fce7f3;padding:30px}
+main{max-width:430px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#be185d;color:white;border:0;cursor:pointer}
+#result{font-size:21px;font-weight:bold}
+</style>
+</head>
+<body>
+<main>
+<h1>Date Difference Calculator</h1>
+<label>Start Date</label>
+<input id="start" type="date">
+<label>End Date</label>
+<input id="end" type="date">
+<button id="calculate">Calculate Difference</button>
+<p id="result">Select two dates.</p>
+</main>
+<script>
+const start=document.getElementById("start");
+const end=document.getElementById("end");
+const result=document.getElementById("result");
+
+document.getElementById("calculate").onclick=()=>{
+if(!start.value||!end.value){
+result.textContent="Please select both dates.";
+return;
+}
+const a=Date.parse(start.value+"T00:00:00Z");
+const b=Date.parse(end.value+"T00:00:00Z");
+if(!Number.isFinite(a)||!Number.isFinite(b)){
+result.textContent="Invalid date.";
+return;
+}
+const days=Math.abs(b-a)/86400000;
+result.textContent="Difference: "+days+" days";
+};
+</script>
+</main>
+</body>
+</html>
