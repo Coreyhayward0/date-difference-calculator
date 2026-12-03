@@ -10,3 +10,5 @@ A simple tool for calculating differences between dates.
 
 ## Purpose
 To help users calculate time between dates.
+## Usage
+Select two dates to calculate the number of days between them.
