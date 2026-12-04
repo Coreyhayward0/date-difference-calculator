@@ -12,3 +12,5 @@ A simple tool for calculating differences between dates.
 To help users calculate time between dates.
 ## Usage
 Select two dates to calculate the number of days between them.
+## Example
+Calculate the number of days between January 1 and January 10.
