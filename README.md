@@ -16,3 +16,6 @@ Select two dates to calculate the number of days between them.
 Calculate the number of days between January 1 and January 10.
 ## Project Goals
 Provide an easy way to calculate differences between dates.
+## Key Benefits
+- Simple date comparisons
+- Quick day calculations
