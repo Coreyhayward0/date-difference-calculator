@@ -19,3 +19,5 @@ Provide an easy way to calculate differences between dates.
 ## Key Benefits
 - Simple date comparisons
 - Quick day calculations
+## Future Improvements
+- Support additional date formats.
