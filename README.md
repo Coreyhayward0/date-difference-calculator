@@ -21,3 +21,5 @@ Provide an easy way to calculate differences between dates.
 - Quick day calculations
 ## Future Improvements
 - Support additional date formats.
+## Usage Tips
+Check both selected dates before calculating.
