@@ -23,3 +23,5 @@ Provide an easy way to calculate differences between dates.
 - Support additional date formats.
 ## Usage Tips
 Check both selected dates before calculating.
+## Testing Checklist
+- [ ] Check calculations between two known dates.
